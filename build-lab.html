@@ -205,6 +205,9 @@ table.compare{width:100%;min-width:620px;border-collapse:collapse;font-size:15px
 
 footer{border-top:1px solid var(--rule);padding:26px 20px;text-align:center;font-family:var(--mono);font-size:10.5px;letter-spacing:0.14em;color:var(--muted)}
 </style>
+<!-- Vercel Web Analytics -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 
@@ -405,7 +408,7 @@ footer{border-top:1px solid var(--rule);padding:26px 20px;text-align:center;font
         <p class="seats-left" data-c="left"></p>
         <p class="deadline" data-c="deadline"></p>
         <p class="countdown" data-c="countdown"></p>
-        <a class="btn white" data-c="cta" href="https://pay.bluevine.com/p/fd7683542dca45ca88ca49253a70886f/pay/">Claim your spot <span aria-hidden="true">→</span></a>
+        <a class="btn white" data-c="cta" href="/go/join">Claim your spot <span aria-hidden="true">→</span></a>
         <p class="cohort-note" data-c="note">Four weekly sessions. No one joins after a cohort starts.</p>
       </div>
     </div>
@@ -439,7 +442,7 @@ footer{border-top:1px solid var(--rule);padding:26px 20px;text-align:center;font
   var CAPACITY = 10;
   var FIRST_COHORT = {y:2027, m:0};          // January 2027
   var SEATS_TAKEN = {"2027-01": 0};          // paid seats per cohort, updated by hand until Stripe is connected
-  var PAY_URL = "https://pay.bluevine.com/p/fd7683542dca45ca88ca49253a70886f/pay/";
+  var PAY_URL = "/go/join";   // counts the click, then forwards to checkout
   // Review helpers (staging only): ?preview_date=2027-01-05T20:00-05:00&seats=2027-01:10,2027-02:8
   var qs = new URLSearchParams(location.search);
   var NOW_OVERRIDE = qs.get("preview_date") ? Date.parse(qs.get("preview_date")) : null;
