@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>My AI Playground — Marissa Denise Wilson</title>
-<meta name="description" content="Tools, workflows, and products I've built with AI, including Shelf, an AI-guided design tool for physical product founders, plus reusable Claude prompts.">
+<meta name="description" content="Tools, workflows, and products I've built with AI, including Shelf, an AI-guided design tool for physical product founders, YE Pitch, a pitch competition platform built for classrooms, plus reusable Claude prompts.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Marissa Denise Wilson">
 <meta property="og:title" content="My AI Playground — Marissa Denise Wilson">
-<meta property="og:description" content="Tools, workflows, and products I've built with AI, including Shelf, an AI-guided design tool for physical product founders, plus reusable Claude prompts.">
+<meta property="og:description" content="Tools, workflows, and products I've built with AI, including Shelf, an AI-guided design tool for physical product founders, YE Pitch, a pitch competition platform built for classrooms, plus reusable Claude prompts.">
 <meta property="og:url" content="https://marissadwilson.com/playground">
 <meta property="og:image" content="https://marissadwilson.com/images/og-marissa.jpg">
 <meta property="og:image:width" content="1200">
@@ -120,6 +120,22 @@ footer{border-top:0.5px solid var(--rule);padding:2rem 3rem;display:flex;align-i
 .modal-copy-btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;padding:11px 22px;background:var(--sky-accent);color:var(--white);border:none;border-radius:2px;cursor:pointer;transition:background 0.2s}
 .modal-copy-btn:hover{background:var(--navy-mid)}
 
+/* CASE STUDY EXTRAS */
+.case-hero-img{width:100%;border-radius:6px;display:block;border:0.5px solid var(--rule);margin-bottom:1rem}
+.case-p{font-size:15px;font-weight:300;color:var(--text);line-height:1.85;margin-bottom:1.25rem;max-width:680px}
+.case-flow{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:2rem 0 3rem}
+.case-step{padding:1.25rem;border:0.5px solid var(--rule);border-radius:6px}
+.case-step-num{font-family:var(--mono);font-size:10px;letter-spacing:0.12em;color:var(--sky-accent);text-transform:uppercase;margin-bottom:0.5rem}
+.case-step-text{font-size:13px;color:var(--text);line-height:1.65;font-weight:300}
+.shot{margin:0}
+.shot img{width:100%;border-radius:6px;display:block;border:0.5px solid var(--rule)}
+.shot figcaption{font-size:12px;color:var(--muted);line-height:1.6;font-weight:300;margin-top:0.6rem}
+.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-bottom:3rem}
+.stat{padding:1.5rem;border:0.5px solid var(--rule);border-radius:6px}
+.stat-num{font-family:var(--serif);font-size:40px;font-weight:300;color:var(--ink);line-height:1;margin-bottom:0.6rem}
+.stat-label{font-size:12px;color:var(--muted);line-height:1.6;font-weight:300}
+.case-credit{margin-top:4rem;padding-top:2rem;border-top:0.5px solid var(--rule);font-size:13px;color:var(--muted);line-height:1.8;font-weight:300;max-width:640px}
+
 @media(max-width:768px){
   .entry{grid-template-columns:1fr;gap:2rem}
   .entry-right{align-items:flex-start}
@@ -127,7 +143,7 @@ footer{border-top:0.5px solid var(--rule);padding:2rem 3rem;display:flex;align-i
   nav{padding:0 1.5rem}
   .nav-back{left:1.5rem}
   .pg-title{font-size:44px}
-  .interview-grid,.slide-grid,.mvp-grid{grid-template-columns:1fr}
+  .interview-grid,.slide-grid,.mvp-grid,.case-flow,.stat-grid{grid-template-columns:1fr}
   .shelf-inner{padding:3rem 1.5rem 5rem}
   .shelf-nav{padding:0 1.5rem}
 }
@@ -223,6 +239,104 @@ footer{border-top:0.5px solid var(--rule);padding:2rem 3rem;display:flex;align-i
   </div>
 </div>
 
+<!-- YE PITCH OVERLAY PAGE -->
+<div class="shelf-page" id="yepitch-page">
+  <div class="shelf-nav">
+    <button class="shelf-nav-back" onclick="closeCase('yepitch-page')">
+      <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+      Back to playground
+    </button>
+  </div>
+  <div class="shelf-inner">
+    <div class="shelf-overline">Builder · Young Entrepreneur Institute · 2026</div>
+    <div class="shelf-title"><em>YE Pitch</em> — A pitch competition built for classrooms</div>
+    <p class="shelf-body">YE Pitch runs the Young Entrepreneur National Pitch Challenge end to end: submissions, judging, reporting and partner competitions. I built it for YEI while managing the challenge as Senior Program Manager, to fix the part of the job that cost teachers and our team the most time — getting a whole class's videos in, and getting clean data back out.</p>
+    <div class="shelf-ctas">
+      <a class="shelf-btn shelf-btn-fill" href="https://yepitch.com/" target="_blank" rel="noopener">Visit YE Pitch ↗</a>
+      <a class="shelf-btn shelf-btn-outline" href="https://www.yepitch.com/daretodream" target="_blank" rel="noopener">See the first partner ↗</a>
+    </div>
+    <img class="case-hero-img" src="/images/proof-yepitch.jpg" alt="The YE Pitch homepage, with buttons for educators and students to enter the Young Entrepreneur Pitch Challenge" loading="lazy">
+
+    <div class="shelf-section-label">The problem · Software built for one entry at a time</div>
+    <p class="case-p">We ran the challenge on Reviewer. Like most competition management software, it assumes one person submitting one video. That's not how YEI's competition works. Most of our entries come from teachers submitting on behalf of their classes — sometimes 20, 30, 50, even 100 videos at once.</p>
+    <p class="case-p">So the real workflow lived outside the platform:</p>
+    <div class="case-flow">
+      <div class="case-step"><div class="case-step-num">Step 01</div><div class="case-step-text">Teachers organized their class's entries in a spreadsheet and sent it to us.</div></div>
+      <div class="case-step"><div class="case-step-num">Step 02</div><div class="case-step-text">We sent the spreadsheets to Reviewer's customer service to upload everything for us.</div></div>
+      <div class="case-step"><div class="case-step-num">Step 03</div><div class="case-step-text">When we pulled data and reports, everything was messy and nothing matched up.</div></div>
+    </div>
+    <p class="case-p">We were paying for a platform we couldn't actually use the way it was designed, and it wasn't making anything simpler for teachers or for us.</p>
+
+    <div class="shelf-section-label">Research · 2.5 years in the seat</div>
+    <p class="case-p">I managed this program for two and a half years. After every competition we surveyed educators, and they kept telling us the same things.</p>
+    <div class="interview-grid">
+      <div class="interview-card">
+        <div class="interview-card-who">Signal 01 · Post-competition surveys</div>
+        <div class="interview-card-name">Teachers submitting for a whole class</div>
+        <div class="interview-row">
+          <div class="interview-row-label">Top need</div>
+          <div class="interview-row-text">An easier way to submit videos.</div>
+        </div>
+        <div class="interview-row">
+          <div class="interview-row-label">What we tried</div>
+          <div class="interview-row-text">A few different submission variations. Teachers still preferred the spreadsheet — even though it was the hardest path on our end.</div>
+        </div>
+        <div class="interview-row">
+          <div class="interview-row-label">Design response</div>
+          <div class="interview-row-text">Stop fighting the spreadsheet. Educators upload one spreadsheet for their entire class, right in the platform, and check every entry's status themselves.</div>
+        </div>
+      </div>
+      <div class="interview-card">
+        <div class="interview-card-who">Signal 02 · Teachers of older students</div>
+        <div class="interview-card-name">Students who submit on their own</div>
+        <div class="interview-row">
+          <div class="interview-row-label">Preference</div>
+          <div class="interview-row-text">Let students submit their own pitches instead of the teacher doing it for them.</div>
+        </div>
+        <div class="interview-row">
+          <div class="interview-row-label">The gap</div>
+          <div class="interview-row-text">Teachers had no way to see who from their class had actually submitted. They had to ask us, and we'd go into the platform, export the data and send it back.</div>
+        </div>
+        <div class="interview-row">
+          <div class="interview-row-label">Design response</div>
+          <div class="interview-row-text">Teachers can see who submitted on behalf of their class without having to ask us.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="shelf-section-label">Product · What I built</div>
+    <div class="slide-grid">
+      <figure class="shot"><img src="/images/yepitch/submit.jpg" alt="Submit a Pitch page with two paths: I'm an educator, and I'm submitting one pitch" loading="lazy"><figcaption>Two front doors: educators upload a whole class at once, and students or families submit one pitch.</figcaption></figure>
+      <figure class="shot"><img src="/images/yepitch/educator.jpg" alt="Educator workspace showing a class submission marked Received" loading="lazy"><figcaption>The educator workspace keeps individual pitches and class submissions in one place, with a live status.</figcaption></figure>
+      <figure class="shot"><img src="/images/yepitch/judge.jpg" alt="Judge workspace with a pitch on the left and scoring for clarity, creativity and persuasiveness on the right" loading="lazy"><figcaption>Judges review one pitch at a time and score it against the rubric. Each score saves before the next pitch loads.</figcaption></figure>
+      <figure class="shot"><img src="/images/yepitch/partner-admin.jpg" alt="Competition workspace for a partner challenge with submissions, permissions, judging, reports and showcase" loading="lazy"><figcaption>Every competition gets its own workspace for submissions, permissions, judging, reports and the winners showcase.</figcaption></figure>
+    </div>
+    <p class="case-p" style="font-size:12px;color:var(--muted)">Workspace screenshots use test data. No student information is shown.</p>
+
+    <div class="shelf-section-label">Partners · From one competition to a platform</div>
+    <p class="case-p">Building it ourselves meant other organizations could run their own competitions on the same platform, with their own branding and their own address. Dare to Dream, with Shawnee State University, is the first partner — a $25K partnership.</p>
+    <div class="mvp-grid">
+      <a class="mvp-card" href="https://www.yepitch.com/daretodream" target="_blank" rel="noopener" style="padding:0;overflow:hidden">
+        <img src="/images/yepitch/dare-to-dream.jpg" alt="Dare to Dream and Shawnee State University logos" loading="lazy" style="width:100%;display:block;border-bottom:0.5px solid var(--rule)">
+        <div style="padding:0 1.75rem 1.75rem;display:flex;flex-direction:column;gap:0.75rem">
+          <div class="mvp-card-label">Partner 01 · Shawnee State University</div>
+          <div class="mvp-card-title">Dare to Dream</div>
+          <span class="mvp-link">View the competition ↗</span>
+        </div>
+      </a>
+      <div class="stat" style="display:flex;flex-direction:column;justify-content:center;gap:1.75rem">
+        <div><div class="stat-num">14</div><div class="stat-label">Submissions in the first weeks after launch, with the deadline still open.</div></div>
+        <div><div class="stat-num">$25K</div><div class="stat-label">First partner competition on the platform.</div></div>
+      </div>
+    </div>
+
+    <div class="shelf-section-label">Process · How I build with AI</div>
+    <p class="case-p">I built YE Pitch with AI coding agents, with a release process set up so I wasn't the only one checking the work. One agent builds each release. A separate QA agent tests it independently on a staging copy of the site, and the two go back and forth until every item passes. Nothing goes live until I review it and approve it.</p>
+
+    <p class="case-credit">Built for the Young Entrepreneur Institute (YEI). As Senior Program Manager, I ran the National Pitch Challenge, and I built YE Pitch to make that work easier for our team, our teachers and our judges.</p>
+  </div>
+</div>
+
 <!-- NAV -->
 <nav>
   <button class="nav-back" onclick="history.back()">← Portfolio</button>
@@ -259,11 +373,27 @@ footer{border-top:0.5px solid var(--rule);padding:2rem 3rem;display:flex;align-i
     </div>
   </div>
 
-  <!-- 02 TORI -->
+  <!-- 02 YE PITCH -->
   <div class="entry">
     <div class="entry-left">
       <div class="entry-meta">
         <span class="entry-num">02</span>
+        <div class="entry-dot"></div>
+        <span class="entry-tag">Research · Product development · Partnerships</span>
+      </div>
+      <div class="entry-title"><em>YE Pitch</em> — A pitch competition built for classrooms</div>
+      <p class="entry-body">The platform behind the Young Entrepreneur National Pitch Challenge, built for YEI. Teachers submit a whole class with one spreadsheet and see who's entered, judges score one pitch at a time, and partners run their own branded competitions. First partner: Dare to Dream with Shawnee State University.</p>
+    </div>
+    <div class="entry-right">
+      <button class="btn btn-fill" onclick="openCase('yepitch-page')">View research + build ↗</button>
+    </div>
+  </div>
+
+  <!-- 03 TORI -->
+  <div class="entry">
+    <div class="entry-left">
+      <div class="entry-meta">
+        <span class="entry-num">03</span>
         <div class="entry-dot"></div>
         <span class="entry-tag">Product development</span>
       </div>
@@ -275,11 +405,11 @@ footer{border-top:0.5px solid var(--rule);padding:2rem 3rem;display:flex;align-i
     </div>
   </div>
 
-  <!-- 03 INVOICE GENERATOR -->
+  <!-- 04 INVOICE GENERATOR -->
   <div class="entry">
     <div class="entry-left">
       <div class="entry-meta">
-        <span class="entry-num">03</span>
+        <span class="entry-num">04</span>
         <div class="entry-dot"></div>
         <span class="entry-tag">Claude prompt · Billing automation</span>
       </div>
@@ -291,11 +421,11 @@ footer{border-top:0.5px solid var(--rule);padding:2rem 3rem;display:flex;align-i
     </div>
   </div>
 
-  <!-- 04 COMPETITIVE PRICING DASHBOARD -->
+  <!-- 05 COMPETITIVE PRICING DASHBOARD -->
   <div class="entry">
     <div class="entry-left">
       <div class="entry-meta">
-        <span class="entry-num">04</span>
+        <span class="entry-num">05</span>
         <div class="entry-dot"></div>
         <span class="entry-tag">Market research · Interactive tool</span>
       </div>
@@ -308,11 +438,11 @@ footer{border-top:0.5px solid var(--rule);padding:2rem 3rem;display:flex;align-i
     </div>
   </div>
 
-  <!-- 05 PLATFORM STRATEGY BUILDER -->
+  <!-- 06 PLATFORM STRATEGY BUILDER -->
   <div class="entry">
     <div class="entry-left">
       <div class="entry-meta">
-        <span class="entry-num">05</span>
+        <span class="entry-num">06</span>
         <div class="entry-dot"></div>
         <span class="entry-tag">Claude prompt · Strategy tooling</span>
       </div>
@@ -400,6 +530,14 @@ function openShelf(){
 }
 function closeShelf(){
   document.getElementById('shelf-page').classList.remove('open');
+}
+function openCase(id){
+  const el=document.getElementById(id);
+  el.classList.add('open');
+  el.scrollTop=0;
+}
+function closeCase(id){
+  document.getElementById(id).classList.remove('open');
 }
 function openModal(id){document.getElementById('modal-'+id).classList.add('open')}
 function closeModal(id){document.getElementById('modal-'+id).classList.remove('open')}
