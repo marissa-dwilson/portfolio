@@ -134,6 +134,8 @@ footer{border-top:0.5px solid var(--rule);padding:2rem 3rem;display:flex;align-i
 .stat{padding:1.5rem;border:0.5px solid var(--rule);border-radius:6px}
 .stat-num{font-family:var(--serif);font-size:40px;font-weight:300;color:var(--ink);line-height:1;margin-bottom:0.6rem}
 .stat-label{font-size:12px;color:var(--muted);line-height:1.6;font-weight:300}
+.case-solve{display:grid;grid-template-columns:1fr;gap:1.25rem;margin-bottom:3.5rem}
+.case-solve-title{font-family:var(--serif);font-size:26px;font-weight:300;color:var(--ink);line-height:1.2;margin-bottom:1rem}
 .case-credit{margin-top:4rem;padding-top:2rem;border-top:0.5px solid var(--rule);font-size:13px;color:var(--muted);line-height:1.8;font-weight:300;max-width:640px}
 
 @media(max-width:768px){
@@ -304,31 +306,55 @@ footer{border-top:0.5px solid var(--rule);padding:2rem 3rem;display:flex;align-i
       </div>
     </div>
 
-    <div class="shelf-section-label">Product · What I built</div>
-    <div class="slide-grid">
-      <figure class="shot"><img src="/images/yepitch/submit.jpg" alt="Submit a Pitch page with two paths: I'm an educator, and I'm submitting one pitch" loading="lazy"><figcaption>Two front doors: educators upload a whole class at once, and students or families submit one pitch.</figcaption></figure>
-      <figure class="shot"><img src="/images/yepitch/educator.jpg" alt="Educator workspace showing a class submission marked Received" loading="lazy"><figcaption>The educator workspace keeps individual pitches and class submissions in one place, with a live status.</figcaption></figure>
-      <figure class="shot"><img src="/images/yepitch/judge.jpg" alt="Judge workspace with a pitch on the left and scoring for clarity, creativity and persuasiveness on the right" loading="lazy"><figcaption>Judges review one pitch at a time and score it against the rubric. Each score saves before the next pitch loads.</figcaption></figure>
-      <figure class="shot"><img src="/images/yepitch/partner-admin.jpg" alt="Competition workspace for a partner challenge with submissions, permissions, judging, reports and showcase" loading="lazy"><figcaption>Every competition gets its own workspace for submissions, permissions, judging, reports and the winners showcase.</figcaption></figure>
-    </div>
-    <p class="case-p" style="font-size:12px;color:var(--muted)">Workspace screenshots use test data. No student information is shown.</p>
+    <div class="shelf-section-label">Product · The problems, and what I built</div>
 
-    <div class="shelf-section-label">Partners · From one competition to a platform</div>
-    <p class="case-p">Building it ourselves meant other organizations could run their own competitions on the same platform, with their own branding and their own address. Dare to Dream, with Shawnee State University, is the first partner — a $25K partnership.</p>
-    <div class="mvp-grid">
-      <a class="mvp-card" href="https://www.yepitch.com/daretodream" target="_blank" rel="noopener" style="padding:0;overflow:hidden">
-        <img src="/images/yepitch/dare-to-dream.jpg" alt="Dare to Dream and Shawnee State University logos" loading="lazy" style="width:100%;display:block;border-bottom:0.5px solid var(--rule)">
-        <div style="padding:0 1.75rem 1.75rem;display:flex;flex-direction:column;gap:0.75rem">
-          <div class="mvp-card-label">Partner 01 · Shawnee State University</div>
-          <div class="mvp-card-title">Dare to Dream</div>
-          <span class="mvp-link">View the competition ↗</span>
-        </div>
-      </a>
-      <div class="stat" style="display:flex;flex-direction:column;justify-content:center;gap:1.75rem">
-        <div><div class="stat-num">14</div><div class="stat-label">Submissions in the first weeks after launch, with the deadline still open.</div></div>
-        <div><div class="stat-num">$25K</div><div class="stat-label">First partner competition on the platform.</div></div>
+    <div class="case-solve">
+      <div class="case-solve-head">
+        <div class="case-step-num">Problem 01 · Class-sized submissions</div>
+        <div class="case-solve-title">Teachers upload the spreadsheet themselves</div>
+        <p class="case-p">Teachers were already organizing their class in a spreadsheet, so the platform takes that spreadsheet directly. They download a template, upload one file for the whole class, and every pitch shows up as its own row they can fix right there. No more emailing files to us, and no more waiting on someone else's customer service to upload it.</p>
       </div>
+      <figure class="shot"><img src="/images/yepitch/spreadsheet.jpg" alt="Educator submission step 2: a class spreadsheet uploaded as five pitch rows, with one row flagged as needing attention" loading="lazy"><figcaption>One upload, five pitches. The platform flags any row that needs attention before the teacher can continue.</figcaption></figure>
     </div>
+
+    <div class="case-solve">
+      <div class="case-solve-head">
+        <div class="case-step-num">Problem 02 · Broken video links</div>
+        <div class="case-solve-title">Links get checked before they reach a judge</div>
+        <p class="case-p">This one hurt every year. Teachers would submit all of their videos, but the Google Drive links weren't set to shareable. We didn't find out until judging, when a judge clicked a link and couldn't watch the pitch. Now every Drive link is checked the moment it's submitted. If it's private, the teacher sees exactly which row it is and how to fix the sharing setting, before anything is submitted.</p>
+      </div>
+      <figure class="shot"><img src="/images/yepitch/link-check.jpg" alt="Spreadsheet rows with statuses: four marked Ready and one flagged with the message Google Drive video is not anonymously viewable, with steps to change the sharing setting" loading="lazy"><figcaption>The link check catches a private Drive video and tells the teacher exactly how to fix it.</figcaption></figure>
+    </div>
+
+    <div class="case-solve">
+      <div class="case-solve-head">
+        <div class="case-step-num">Problem 03 · "Did my students submit?"</div>
+        <div class="case-solve-title">Teachers see who in their class entered</div>
+        <p class="case-p">When older students submit on their own, they list their teacher as their school contact. That connects each pitch to the teacher's account, so teachers can sign in and see every student who submitted, when they submitted and the status of each entry. They can watch the videos and download the list themselves, without ever having to ask us.</p>
+      </div>
+      <figure class="shot"><img src="/images/yepitch/teacher-view.jpg" alt="Teacher workspace section titled Student submissions connected to you, listing three student pitches with school, grade, submitted date and status" loading="lazy"><figcaption>"Student submissions connected to you": the teacher's view of their students' entries.</figcaption></figure>
+    </div>
+
+    <div class="shelf-section-label">Product · Also built</div>
+    <div class="slide-grid">
+      <figure class="shot"><img src="/images/yepitch/submit.jpg" alt="Submit a Pitch page with two paths: I'm an educator, and I'm submitting one pitch" loading="lazy"><figcaption>Two front doors: educators submit a whole class, and students or families submit one pitch.</figcaption></figure>
+      <figure class="shot"><img src="/images/yepitch/judge.jpg" alt="Judge workspace with a pitch on the left and scoring for clarity, creativity and persuasiveness on the right" loading="lazy"><figcaption>Judges review one pitch at a time and score it against the rubric. Each score saves before the next pitch loads.</figcaption></figure>
+    </div>
+    <p class="case-p" style="font-size:12px;color:var(--muted)">Workspace screenshots use test data. No real student information is shown.</p>
+
+    <div class="shelf-section-label">Partners · Owning the platform</div>
+    <p class="case-p">Now that YEI owns its own pitch platform, we can pair it with our other services. Dare to Dream, from the Kricker Innovation Hub at Shawnee State University, is our first partnership. Students across Appalachia work through the Dare to Dream learning journey with their class, then submit their pitch videos through a co-branded competition on YE Pitch, with its own page, timeline, prizes and judging.</p>
+    <a class="mvp-card" href="https://www.yepitch.com/daretodream" target="_blank" rel="noopener" style="padding:0;overflow:hidden;margin-bottom:3rem">
+      <img src="/images/yepitch/dare-to-dream.jpg" alt="The Dare to Dream competition page on YE Pitch, co-branded with Shawnee State University, with a 2027 competition timeline" loading="lazy" style="width:100%;display:block;border-bottom:0.5px solid var(--rule)">
+      <div style="padding:0 1.75rem 1.75rem;display:flex;flex-direction:column;gap:0.75rem">
+        <div class="mvp-card-label">Partner 01 · Kricker Innovation Hub, Shawnee State University</div>
+        <div class="mvp-card-title">Dare to Dream</div>
+        <span class="mvp-link">View the competition ↗</span>
+      </div>
+    </a>
+
+    <div class="shelf-section-label">Status · Live</div>
+    <p class="case-p">YE Pitch is live and in use now for the 2027 Young Entrepreneur National Pitch Challenge.</p>
 
     <div class="shelf-section-label">Process · How I build with AI</div>
     <p class="case-p">I built YE Pitch with AI coding agents, with a release process set up so I wasn't the only one checking the work. One agent builds each release. A separate QA agent tests it independently on a staging copy of the site, and the two go back and forth until every item passes. Nothing goes live until I review it and approve it.</p>
@@ -382,7 +408,7 @@ footer{border-top:0.5px solid var(--rule);padding:2rem 3rem;display:flex;align-i
         <span class="entry-tag">Research · Product development · Partnerships</span>
       </div>
       <div class="entry-title"><em>YE Pitch</em> — A pitch competition built for classrooms</div>
-      <p class="entry-body">The platform behind the Young Entrepreneur National Pitch Challenge, built for YEI. Teachers submit a whole class with one spreadsheet and see who's entered, judges score one pitch at a time, and partners run their own branded competitions. First partner: Dare to Dream with Shawnee State University.</p>
+      <p class="entry-body">The platform behind the Young Entrepreneur National Pitch Challenge, built for YEI. Teachers submit a whole class with one spreadsheet, broken video links get caught before judging, and teachers can see which students entered. Partners run their own co-branded competitions on it. First partner: Dare to Dream with Shawnee State University.</p>
     </div>
     <div class="entry-right">
       <button class="btn btn-fill" onclick="openCase('yepitch-page')">View research + build ↗</button>
