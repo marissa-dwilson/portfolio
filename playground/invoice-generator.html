@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Invoice Generator: A Claude Prompt for Notion Time Entries | Marissa Denise Wilson</title>
+<meta name="description" content="A free, reusable Claude prompt that pulls time entries from Notion, calculates hours and generates a client invoice as a Word document.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Marissa Denise Wilson">
+<meta property="og:title" content="Invoice Generator: A Claude Prompt for Notion Time Entries">
+<meta property="og:description" content="A free, reusable Claude prompt that pulls time entries from Notion, calculates hours and generates a client invoice as a Word document.">
+<meta property="og:url" content="https://marissadwilson.com/playground/invoice-generator">
+<meta property="og:image" content="https://marissadwilson.com/images/og-marissa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://marissadwilson.com/playground/invoice-generator">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CreativeWork",
+      "name": "Invoice Generator",
+      "headline": "Invoice Generator: A Claude Prompt for Notion Time Entries",
+      "description": "A free, reusable Claude prompt that pulls time entries from Notion, calculates hours and generates a client invoice as a Word document.",
+      "url": "https://marissadwilson.com/playground/invoice-generator",
+      "image": "https://marissadwilson.com/images/og-marissa.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Marissa Denise Wilson",
+        "url": "https://marissadwilson.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://marissadwilson.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AI Playground",
+          "item": "https://marissadwilson.com/playground"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Invoice Generator",
+          "item": "https://marissadwilson.com/playground/invoice-generator"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Mono:wght@300;400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles/playground.css">
+<!-- Vercel Web Analytics -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+
+<nav>
+  <a class="nav-back" href="/playground">← All projects</a>
+  <div class="nav-links">
+    <a href="/#process">Process</a>
+    <a href="/playground">Playground</a>
+    <a href="/#capsoul">Capsoul</a>
+    <a href="/#contact">Contact</a>
+  </div>
+</nav>
+
+<main class="shelf-inner">
+    <div class="shelf-overline">Claude prompt · Billing automation</div>
+    <h1 class="shelf-title">Invoice Generator</h1>
+    <p class="shelf-body">Pulls time entries from Notion, calculates hours, and generates a branded client invoice as a .docx file. Built to run my own consulting billing — reusable as a Claude prompt you can adapt for yours.</p>
+    <h2 class="shelf-section-label">How it works</h2>
+    <div class="case-flow">
+      <div class="case-step"><div class="case-step-num">Step 01</div><div class="case-step-text">Claude finds your Notion time entries for one client and date range.</div></div>
+      <div class="case-step"><div class="case-step-num">Step 02</div><div class="case-step-text">It calculates each line item and writes outcome-based descriptions.</div></div>
+      <div class="case-step"><div class="case-step-num">Step 03</div><div class="case-step-text">You get a formatted Word invoice with totals and payment instructions.</div></div>
+    </div>
+    <h2 class="shelf-section-label">The prompt</h2>
+    <div class="prompt-block">
+      <p class="case-p">Paste into Claude with Notion connected to generate a client invoice from your time entries.</p>
+      <div class="modal-prompt" id="prompt-invoice">You are a billing assistant. I need you to create a client invoice.
+
+1. Search my Notion for time entries for [CLIENT NAME] from [START DATE] to [END DATE].
+2. For each entry, pull the date, task description, and hours worked.
+3. Calculate each line item: hours x [HOURLY RATE].
+4. Write outcome-based descriptions (e.g. "Strategy session and kickoff" not just "call").
+5. Generate a professional invoice as a Word document (.docx) with:
+   - FROM: [YOUR NAME / COMPANY]
+   - BILL TO: [CLIENT NAME]
+   - Invoice number, date, due date (15 days out)
+   - Line items table: Date | Description | Hours | Rate | Amount
+   - Subtotal and Total Due rows
+   - Payment instructions section
+6. Save and share the file.
+
+Replace all [BRACKETS] with your own details before running.</div>
+      <button class="modal-copy-btn" onclick="copyPrompt('invoice')"><span id="copy-label-invoice">Copy to clipboard</span></button>
+    </div>
+
+    <div class="more">
+      <h2 class="shelf-section-label">More from the playground</h2>
+      <div class="more-links">
+        <a href="/playground/ye-pitch">YE Pitch <span>→</span></a>
+        <a href="/playground/shelf">Shelf <span>→</span></a>
+        <a href="/playground/tori">Tori <span>→</span></a>
+        <a href="/playground/competitive-pricing-dashboard">Competitive Pricing Dashboard <span>→</span></a>
+        <a href="/playground/platform-strategy-builder">Platform Strategy Builder <span>→</span></a>
+      </div>
+    </div>
+</main>
+
+<footer>
+  <span class="footer-text">© 2026 Marissa Denise Wilson</span>
+  <a class="footer-back" href="/playground">← Back to playground</a>
+</footer>
+
+<script>
+function copyPrompt(id){
+  navigator.clipboard.writeText(document.getElementById('prompt-'+id).innerText).then(()=>{
+    const l=document.getElementById('copy-label-'+id);
+    l.textContent='Copied!';
+    setTimeout(()=>{l.textContent='Copy to clipboard'},2000);
+  });
+}
+</script>
+<script>
+// Menu links back to portfolio sections: go to the homepage and scroll there, no #section in the URL
+document.querySelectorAll('a[href^="/#"]').forEach(function(a){
+  a.addEventListener('click',function(e){
+    try{sessionStorage.setItem('scrollTo',a.getAttribute('href').slice(2));}catch(err){return;}
+    e.preventDefault();
+    location.href='/';
+  });
+});
+</script>
+
+</body>
+</html>

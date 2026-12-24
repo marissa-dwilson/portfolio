@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YE Pitch: A Pitch Competition Platform Built for Classrooms | Marissa Denise Wilson</title>
+<meta name="description" content="How I built YE Pitch, the submission, judging and reporting platform for the Young Entrepreneur National Pitch Challenge, around how teachers actually submit.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Marissa Denise Wilson">
+<meta property="og:title" content="YE Pitch: A Pitch Competition Platform Built for Classrooms">
+<meta property="og:description" content="How I built YE Pitch, the submission, judging and reporting platform for the Young Entrepreneur National Pitch Challenge, around how teachers actually submit.">
+<meta property="og:url" content="https://marissadwilson.com/playground/ye-pitch">
+<meta property="og:image" content="https://marissadwilson.com/images/og-marissa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://marissadwilson.com/playground/ye-pitch">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CreativeWork",
+      "name": "YE Pitch",
+      "headline": "YE Pitch: A Pitch Competition Platform Built for Classrooms",
+      "description": "How I built YE Pitch, the submission, judging and reporting platform for the Young Entrepreneur National Pitch Challenge, around how teachers actually submit.",
+      "url": "https://marissadwilson.com/playground/ye-pitch",
+      "image": "https://marissadwilson.com/images/og-marissa.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Marissa Denise Wilson",
+        "url": "https://marissadwilson.com/"
+      },
+      "sameAs": "https://yepitch.com/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://marissadwilson.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AI Playground",
+          "item": "https://marissadwilson.com/playground"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "YE Pitch",
+          "item": "https://marissadwilson.com/playground/ye-pitch"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Mono:wght@300;400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles/playground.css">
+<!-- Vercel Web Analytics -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+
+<nav>
+  <a class="nav-back" href="/playground">← All projects</a>
+  <div class="nav-links">
+    <a href="/#process">Process</a>
+    <a href="/playground">Playground</a>
+    <a href="/#capsoul">Capsoul</a>
+    <a href="/#contact">Contact</a>
+  </div>
+</nav>
+
+<main class="shelf-inner">
+    <div class="shelf-overline">Builder · Young Entrepreneur Institute · 2026</div>
+    <h1 class="shelf-title"><em>YE Pitch</em> — A pitch competition built for classrooms</h1>
+    <p class="shelf-body">YE Pitch is the submission, judging and reporting platform for the Young Entrepreneur National Pitch Challenge. I built it as Senior Program Manager at the Young Entrepreneur Institute after years of running the competition on software that wasn't designed for how our teachers actually submit.</p>
+    <div class="shelf-ctas">
+      <a class="shelf-btn shelf-btn-fill" href="https://yepitch.com/" target="_blank" rel="noopener">Visit YE Pitch ↗</a>
+      <a class="shelf-btn shelf-btn-outline" href="https://www.yepitch.com/daretodream" target="_blank" rel="noopener">See the first partner ↗</a>
+    </div>
+    <img class="case-hero-img" src="/images/yepitch/home.webp" alt="The YE Pitch homepage for the Young Entrepreneur Pitch Challenge, with buttons to submit entries for a class or as a student" loading="lazy">
+
+    <h2 class="shelf-section-label">The problem · Built for one entry at a time</h2>
+    <p class="case-p">We ran the challenge on Reviewer, which like most competition management software is built for one person submitting one video. Most of our entries come from teachers submitting on behalf of their classes, often 20, 30, 50 or even 100 videos at a time.</p>
+    <p class="case-p">That gap pushed the real workflow outside the platform:</p>
+    <div class="case-flow">
+      <div class="case-step"><div class="case-step-num">Step 01</div><div class="case-step-text">Teachers organized their class's entries in a spreadsheet and sent it to our team.</div></div>
+      <div class="case-step"><div class="case-step-num">Step 02</div><div class="case-step-text">We sent each spreadsheet to Reviewer's customer service to upload into the platform.</div></div>
+      <div class="case-step"><div class="case-step-num">Step 03</div><div class="case-step-text">When it was time to pull data and reports, the records were messy and inconsistent.</div></div>
+    </div>
+    <p class="case-p">We were paying for software we couldn't use the way it was designed, and it wasn't making the process simpler for teachers or for our team.</p>
+
+    <h2 class="shelf-section-label">Research · 2.5 years in the seat</h2>
+    <p class="case-p">I managed the program for two and a half years, and we surveyed educators after every competition. The same themes came up every year.</p>
+    <div class="interview-grid">
+      <div class="interview-card">
+        <div class="interview-card-who">Signal 01 · Post-competition surveys</div>
+        <div class="interview-card-name">Teachers submitting for a whole class</div>
+        <div class="interview-row">
+          <div class="interview-row-label">Top need</div>
+          <div class="interview-row-text">An easier way to submit videos.</div>
+        </div>
+        <div class="interview-row">
+          <div class="interview-row-label">What we tried</div>
+          <div class="interview-row-text">Several alternative submission methods. Teachers consistently preferred the spreadsheet, even though it created the most work on our end.</div>
+        </div>
+        <div class="interview-row">
+          <div class="interview-row-label">Design response</div>
+          <div class="interview-row-text">Build around the spreadsheet instead of replacing it. Teachers upload it directly into the platform and track every entry themselves.</div>
+        </div>
+      </div>
+      <div class="interview-card">
+        <div class="interview-card-who">Signal 02 · Teachers of older students</div>
+        <div class="interview-card-name">Students who submit on their own</div>
+        <div class="interview-row">
+          <div class="interview-row-label">Preference</div>
+          <div class="interview-row-text">Teachers of older students prefer to have them submit on their own.</div>
+        </div>
+        <div class="interview-row">
+          <div class="interview-row-label">The gap</div>
+          <div class="interview-row-text">Teachers had no way to see who had submitted, so they asked us, and we exported the data from the platform and sent it back by hand.</div>
+        </div>
+        <div class="interview-row">
+          <div class="interview-row-label">Design response</div>
+          <div class="interview-row-text">Give teachers direct visibility into which of their students have submitted.</div>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="shelf-section-label">What I built</h2>
+
+    <div class="case-solve">
+      <div class="case-solve-head">
+        <div class="case-step-num">Problem 01 · Class-sized submissions</div>
+        <div class="case-solve-title">Upload the whole class at once</div>
+        <p class="case-p">Since teachers already preferred the spreadsheet, I made it the submission itself. Educators download a template, upload one file for the whole class, and each pitch appears as its own editable row. Nothing is emailed to our team, and nothing waits on a vendor's customer service.</p>
+      </div>
+      <figure class="shot"><img src="/images/yepitch/spreadsheet.webp" alt="Educator submission step 2: a class spreadsheet uploaded as five pitch rows, with one row flagged as needing attention" loading="lazy"><figcaption>Five pitches from a single upload. Any row that needs attention is flagged before the teacher can continue.</figcaption></figure>
+    </div>
+
+    <div class="case-solve">
+      <div class="case-solve-head">
+        <div class="case-step-num">Problem 02 · Broken video links</div>
+        <div class="case-solve-title">Check every link before judging</div>
+        <p class="case-p">This was a recurring problem every year. Teachers would submit their videos with Google Drive links that weren't set to shareable, and we didn't find out until judging, when a judge opened a link and couldn't watch the pitch. Now every Drive link is checked when it's uploaded, and if a video is private, the teacher sees which row it is and how to change the setting before submitting.</p>
+      </div>
+      <figure class="shot"><img src="/images/yepitch/link-check.webp" alt="Spreadsheet rows with statuses: four marked Ready and one flagged with the message Google Drive video is not anonymously viewable, with steps to change the sharing setting" loading="lazy"><figcaption>A private Drive link is caught before it ever reaches a judge.</figcaption></figure>
+    </div>
+
+    <div class="case-solve">
+      <div class="case-solve-head">
+        <div class="case-step-num">Problem 03 · "Did my students submit?"</div>
+        <div class="case-solve-title">See who in your class submitted</div>
+        <p class="case-p">When students submit on their own, they list their teacher as their school contact, which connects the pitch to that teacher's account. Teachers can sign in to see which students have submitted, when, and the status of each entry, then watch the videos or download the list without contacting our team.</p>
+      </div>
+      <figure class="shot"><img src="/images/yepitch/teacher-view.webp" alt="Teacher workspace section titled Student submissions connected to you, listing three student pitches with school, grade, submitted date and status" loading="lazy"><figcaption>The teacher's view of pitches their students submitted independently.</figcaption></figure>
+    </div>
+
+    <h2 class="shelf-section-label">Also built</h2>
+    <div class="slide-grid">
+      <figure class="shot"><img src="/images/yepitch/submit.webp" alt="Submit a Pitch page with two paths: I'm an educator, and I'm submitting one pitch" loading="lazy"><figcaption>Separate paths for educators submitting a class and students submitting one pitch.</figcaption></figure>
+      <figure class="shot"><img src="/images/yepitch/judge.webp" alt="Judge workspace with a pitch on the left and scoring for clarity, creativity and persuasiveness on the right" loading="lazy"><figcaption>Judges score one pitch at a time against the rubric, and each score saves before the next pitch loads.</figcaption></figure>
+    </div>
+    <p class="case-p" style="font-size:12px;color:var(--muted)">Screenshots use test data. No student information is shown.</p>
+
+    <h2 class="shelf-section-label">Partners</h2>
+    <p class="case-p">Owning the platform means YEI can now pair it with our other services. Our first partnership is Dare to Dream with the Kricker Innovation Hub at Shawnee State University. Students complete the Dare to Dream learning journey with their class, then submit their pitch videos to a co-branded competition on YE Pitch with its own page, timeline, prizes and judging.</p>
+    <a class="mvp-card" href="https://www.yepitch.com/daretodream" target="_blank" rel="noopener" style="padding:0;overflow:hidden;margin-bottom:1.5rem">
+      <img src="/images/yepitch/dare-to-dream.webp" alt="The Dare to Dream competition page on YE Pitch, co-branded with Shawnee State University, with a 2027 competition timeline" loading="lazy" style="width:100%;display:block;border-bottom:0.5px solid var(--rule)">
+      <div style="padding:0 1.75rem 1.75rem;display:flex;flex-direction:column;gap:0.75rem">
+        <div class="mvp-card-label">Partner 01 · Kricker Innovation Hub, Shawnee State University</div>
+        <div class="mvp-card-title">Dare to Dream</div>
+        <span class="mvp-link">View the competition ↗</span>
+      </div>
+    </a>
+    <figure class="shot" style="margin-bottom:3rem"><img src="/images/yepitch/dtd-judge.webp" alt="Dare to Dream judge page on YE Pitch, co-branded with Shawnee State University, inviting people to register to judge" loading="lazy"><figcaption>Each partner competition also recruits and manages its own judges on the platform.</figcaption></figure>
+
+    <h2 class="shelf-section-label">Status · Live</h2>
+    <p class="case-p">YE Pitch is live and in use for the 2027 Young Entrepreneur National Pitch Challenge.</p>
+
+    <h2 class="shelf-section-label">Process · How I build with AI</h2>
+    <p class="case-p">I built YE Pitch with AI coding agents and designed the release process so that every change is checked independently. One agent builds each release, a separate agent tests it on a staging version of the site, and the work goes back and forth until every item passes. Nothing goes live until I've reviewed and approved it.</p>
+
+    <p class="case-credit">Built for the Young Entrepreneur Institute. As Senior Program Manager, I built YE Pitch to simplify the work for our team, our teachers and our judges.</p>
+
+    <div class="more">
+      <h2 class="shelf-section-label">More from the playground</h2>
+      <div class="more-links">
+        <a href="/playground/shelf">Shelf <span>→</span></a>
+        <a href="/playground/tori">Tori <span>→</span></a>
+        <a href="/playground/invoice-generator">Invoice Generator <span>→</span></a>
+        <a href="/playground/competitive-pricing-dashboard">Competitive Pricing Dashboard <span>→</span></a>
+        <a href="/playground/platform-strategy-builder">Platform Strategy Builder <span>→</span></a>
+      </div>
+    </div>
+</main>
+
+<footer>
+  <span class="footer-text">© 2026 Marissa Denise Wilson</span>
+  <a class="footer-back" href="/playground">← Back to playground</a>
+</footer>
+
+<script>
+// Menu links back to portfolio sections: go to the homepage and scroll there, no #section in the URL
+document.querySelectorAll('a[href^="/#"]').forEach(function(a){
+  a.addEventListener('click',function(e){
+    try{sessionStorage.setItem('scrollTo',a.getAttribute('href').slice(2));}catch(err){return;}
+    e.preventDefault();
+    location.href='/';
+  });
+});
+</script>
+
+</body>
+</html>
